@@ -87,8 +87,8 @@ body {
 .mobile-menu.open { max-height: 28rem; }
 
 /* ---- Hero ---- */
-.hero-overlay {
-  background: linear-gradient(160deg, rgba(4, 28, 22, 0.78) 0%, rgba(14, 74, 56, 0.55) 55%, rgba(4, 28, 22, 0.45) 100%);
+.hero-section {
+  background: linear-gradient(160deg, var(--color-brand-800) 0%, var(--color-brand) 55%, var(--color-brand-700) 100%);
 }
 
 .hero-kicker {
