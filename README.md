@@ -1,21 +1,6 @@
 # Dust Busst — Static Website
 
-Professional housekeeping & facility management website for **Dust Busst**, Bengaluru.
-
-## Pages
-
-- `index.html` — Home (hero, services overview, why choose us, customer segments, CTA)
-- `about.html` — About Us (who we are, vision, mission, working process, commitment)
-- `services.html` — Services (4 services with images, customer segments)
-- `contact.html` — Contact (phone, WhatsApp, email, Google Maps)
-- `faq.html` — FAQ (5 questions, accordion)
-
-## Tech
-
-- Pure HTML + Tailwind CSS (CDN) + vanilla JS
-- No build step, no npm — just static files
-- Inter font (Google Fonts)
-- Pexels CDN images for services, local images for customer segments
+Professional housekeeping & facility management website for **Dust Busst LLP**, Bengaluru.
 
 ## Local Preview
 
@@ -27,12 +12,30 @@ npx serve .
 python -m http.server 8000
 ```
 
+Then visit `http://localhost:8000` (or the port `serve` prints).
+
+## Pages
+
+- `index.html` — Home (hero, statement, work, videos, pricing teaser)
+- `pricing.html` — Package cards, room jobs, mini services
+- `about.html` — Crew, process, clips
+- `services.html` — Deep clean, offices, upholstery, on-demand
+- `contact.html` — WhatsApp enquiry form, map
+- `faq.html` — Accordion
+
+## Tech
+
+- Pure HTML + Tailwind CSS (CDN) + vanilla JS
+- GSAP + ScrollTrigger (CDN) for scroll chapters
+- No build step, no npm required
+- Inter + Instrument Serif (Google Fonts)
+- Client photos in `images/`, work clips in `videos/`
+
 ## Deploy to GitHub Pages
 
-1. Create a GitHub repo (e.g. `dustbusst.github.io` or any name)
-2. Push this folder to the `main` branch
-3. Go to **Settings > Pages** > Source: `main` branch, root `/`
-4. GitHub will serve the site at `https://<username>.github.io/<repo>/`
+1. Push this folder to the `main` branch
+2. Go to **Settings > Pages** > Source: `main` branch, root `/`
+3. Site is served at `https://dustbusst.com` (`CNAME` is set)
 
 ## Connect dustbusst.com Domain
 
@@ -54,7 +57,7 @@ DNS changes may take up to 24 hours to propagate.
 
 ## Swapping the Logo
 
-The site uses a text-based "DB" + "DUST BUSST" logo. To use an image logo:
+The site uses a text-based "DB" + "DUST BUSST" mark. To use an image logo:
 
 1. Add your logo to `images/logo.png` (or .svg)
 2. In each HTML file, replace the `<a>` inside `<nav>` that contains the text logo with:
